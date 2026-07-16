@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "615784545109",
+    "firebase_url": "https://doanln-eda1f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "doanln-eda1f",
+    "storage_bucket": "doanln-eda1f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615784545109:android:b3c6d5e60363c547dacddc",
+        "android_client_info": {
+          "package_name": "com.energy.energy_monitor_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkv6Q80Efqtyh89uZKbIAgQ1gGQvVs1sA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
